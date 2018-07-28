@@ -1,3 +1,7 @@
+## Web Standards
+
+[https://caniuse.com/](https://caniuse.com/)
+
 ## Pretifiers
 
 [https://jsonformatter.curiousconcept.com/](https://jsonformatter.curiousconcept.com/)
