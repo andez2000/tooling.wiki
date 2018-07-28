@@ -2,5 +2,5 @@ Welcome to the Tooling wiki!  This is not a source repository.  Just a set of co
 
 Windows Tools
 
-[[Online Tools|wiki/Online Tools]]
+[[Online Tools|Online Tools]]
 
