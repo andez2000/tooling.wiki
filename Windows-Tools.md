@@ -18,6 +18,10 @@ A set of windows productivity tools for development.
 
 [Test Mail Server Tool](https://toolheap.com/)
 
+# Linq
+
+[Linqpad](https://www.linqpad.net/)
+
 # Alternatives
 
 If you want to find alternatives to the above then look here:
