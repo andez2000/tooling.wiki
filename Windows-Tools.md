@@ -27,3 +27,9 @@ A set of windows productivity tools for development.
 If you want to find alternatives to the above then look here:
 
 [https://alternativeto.net](https://alternativeto.net)
+
+# Architecture
+
+[draw.io](https://about.draw.io/integrations/#integrations_offline)
+
+[c4 model plugin](https://github.com/tobiashochguertel/c4-draw.io)
