@@ -2,6 +2,8 @@
 
 [http://www.davefarley.net/?p=220](http://www.davefarley.net/?p=220)
 
+[UncleBob - The Three Rules Of Tdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
+
 # Misc Testing Links
 
 [http://blog.codepipes.com/testing/software-testing-antipatterns.html](http://blog.codepipes.com/testing/software-testing-antipatterns.html)
