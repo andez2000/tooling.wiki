@@ -2,6 +2,8 @@
 
 [Dofactory](https://www.dofactory.com/net/design-patterns)
 
+[dotnetcodr.com](https://dotnetcodr.com/architecture-and-patterns/)
+
 ## Whiteboards
 
 [Awwapp](https://awwapp.com/#)
