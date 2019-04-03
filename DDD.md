@@ -112,3 +112,14 @@
 [Domain-Driven Design Europe](https://www.youtube.com/channel/UC3PGn-hQdbtRiqxZK9XBGqQ/videos)
 
 [Explore DDD](https://www.youtube.com/channel/UCcpKGt6MVvz7dISXLlMGmag/videos)
+
+# YouTube Videos
+
+[DDD Dead Simple - Robert Friberg](https://www.youtube.com/watch?v=0WO3H_MOjrI)
+
+[Domain Driven Design: The Good Parts - Jimmy Bogard](https://www.youtube.com/watch?v=U6CeaA-Phqo)
+
+[Keynote -- DDD Global Introduction. DDD IASA (2/8)](https://www.youtube.com/watch?v=lVjxxhA10w0)
+
+
+
