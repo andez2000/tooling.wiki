@@ -10,6 +10,8 @@
 
 [https://www.jsonwebtoken.io/](https://www.jsonwebtoken.io/)
 
+[https://jwt.io/](https://jwt.io/)
+
 ## RegEx
 
 [https://regexr.com/](https://regexr.com/)
