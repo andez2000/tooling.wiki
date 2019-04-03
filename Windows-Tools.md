@@ -14,6 +14,10 @@ A set of windows productivity tools for development.
 
 [Postman](https://www.getpostman.com/)
 
+# SMTP
+
+[Test Mail Server Tool](https://toolheap.com/)
+
 # Alternatives
 
 If you want to find alternatives to the above then look here:
