@@ -107,6 +107,10 @@
 
 [https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/microservice-ddd-cqrs-patterns/](https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/microservice-ddd-cqrs-patterns/)
 
+# Agile
+
+[Paul Rayner DDD and Agile Coexist](https://www.infoq.com/news/2016/06/rayner-ddd-agile-coexist)
+
 # YouTube Channels
 
 [Domain-Driven Design Europe](https://www.youtube.com/channel/UC3PGn-hQdbtRiqxZK9XBGqQ/videos)
