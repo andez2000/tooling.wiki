@@ -6,6 +6,8 @@
 
 [https://jsonformatter.curiousconcept.com/](https://jsonformatter.curiousconcept.com/)
 
+[http://poorsql.com/](http://poorsql.com/)
+
 ## Encoding/Decoding
 
 [https://www.jsonwebtoken.io/](https://www.jsonwebtoken.io/)
