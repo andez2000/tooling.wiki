@@ -51,6 +51,42 @@
 
 [https://lostechies.com/joeocampo/2007/04/15/a-discussion-on-domain-driven-design-entities/](https://lostechies.com/joeocampo/2007/04/15/a-discussion-on-domain-driven-design-entities/)
 
+## Sagas
+
+[http://udidahan.com/2009/04/20/saga-persistence-and-event-driven-architectures/](http://udidahan.com/2009/04/20/saga-persistence-and-event-driven-architectures/)
+
+## Double Dispatch
+
+[https://lostechies.com/jimmybogard/2010/03/30/strengthening-your-domain-the-double-dispatch-pattern/](https://lostechies.com/jimmybogard/2010/03/30/strengthening-your-domain-the-double-dispatch-pattern/)
+
+# Misc
+
+[https://www.infoq.com/articles/ddd-in-practice](https://www.infoq.com/articles/ddd-in-practice)
+
+[https://software2cents.wordpress.com/2014/04/09/when-ddd-leads-to-crud/](https://software2cents.wordpress.com/2014/04/09/when-ddd-leads-to-crud/)
+
+[http://udidahan.com/2009/01/24/ddd-many-to-many-object-relational-mapping/](http://udidahan.com/2009/01/24/ddd-many-to-many-object-relational-mapping/)
+
+[http://domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf](http://domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf)
+
+[https://stackoverflow.com/questions/10324988/crud-in-ddd-application-services](https://stackoverflow.com/questions/10324988/crud-in-ddd-application-services)
+
+[https://stackoverflow.com/questions/20011041/advice-on-mapping-of-entities-to-domain-objects/20012730#20012730](https://stackoverflow.com/questions/20011041/advice-on-mapping-of-entities-to-domain-objects/20012730#20012730)
+
+[https://lostechies.com/jimmybogard/2008/12/16/domain-models-in-presentation-frameworks/](https://lostechies.com/jimmybogard/2008/12/16/domain-models-in-presentation-frameworks/)
+
+[blog.gauffin.org/2012/09/why-domain-driven-design-ddd-is-so-great/](blog.gauffin.org/2012/09/why-domain-driven-design-ddd-is-so-great/)
+
+[https://www.slideshare.net/PascalLaurin/implementing-ddd-with-c](https://www.slideshare.net/PascalLaurin/implementing-ddd-with-c)
+
+[https://dotnetcodr.com/2015/08/06/domain-driven-design-with-web-api-revisited-part-1-introduction/](https://dotnetcodr.com/2015/08/06/domain-driven-design-with-web-api-revisited-part-1-introduction/)
+
+[https://www.daniellittle.xyz/tag/domain-driven-design/](https://www.daniellittle.xyz/tag/domain-driven-design/)
+
+[https://www.codeproject.com/Articles/339725/Domain-Driven-Design-Clear-Your-Concepts-Before-Yo](https://www.codeproject.com/Articles/339725/Domain-Driven-Design-Clear-Your-Concepts-Before-Yo)
+
+[https://www.red-gate.com/simple-talk/dotnet/net-framework/take-your-crud-to-the-next-level-with-ddd-concepts/](https://www.red-gate.com/simple-talk/dotnet/net-framework/take-your-crud-to-the-next-level-with-ddd-concepts/)
+
 # YouTube Channels
 
 [Domain-Driven Design Europe](https://www.youtube.com/channel/UC3PGn-hQdbtRiqxZK9XBGqQ/videos)
