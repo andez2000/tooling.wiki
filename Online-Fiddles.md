@@ -12,7 +12,7 @@ You will find a list of online places you can have a play with code without the 
 
 ## Typescript
 
-[Typescript](https://www.typescriptlang.org/play/)
+[https://www.typescriptlang.org/play/](https://www.typescriptlang.org/play/)
 
 ## Dot Net (C#, VB, F#)
 
