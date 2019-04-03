@@ -105,6 +105,10 @@
 
 (https://www.infoq.com/news/2016/02/ddd-microservices?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global#.VsRd889rppM.twitter)
 
+[https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/microservice-ddd-cqrs-patterns/](https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/microservice-ddd-cqrs-patterns/)
+
 # YouTube Channels
 
 [Domain-Driven Design Europe](https://www.youtube.com/channel/UC3PGn-hQdbtRiqxZK9XBGqQ/videos)
+
+[Explore DDD](https://www.youtube.com/channel/UCcpKGt6MVvz7dISXLlMGmag/videos)
