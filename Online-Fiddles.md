@@ -10,6 +10,10 @@ You will find a list of online places you can have a play with code without the 
 
 [https://codepen.io/](https://codepen.io/)
 
+## Typescript
+
+[Typescript](https://www.typescriptlang.org/play/)
+
 ## Dot Net (C#, VB, F#)
 
 [https://dotnetfiddle.net](https://dotnetfiddle.net)
