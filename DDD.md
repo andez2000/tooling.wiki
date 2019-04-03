@@ -47,6 +47,10 @@
 
 [https://www.developerfusion.com/article/10077/domain-driven-design-a-step-by-step-guide-part-2/](https://www.developerfusion.com/article/10077/domain-driven-design-a-step-by-step-guide-part-2/)
 
+## Entities
 
+[https://lostechies.com/joeocampo/2007/04/15/a-discussion-on-domain-driven-design-entities/](https://lostechies.com/joeocampo/2007/04/15/a-discussion-on-domain-driven-design-entities/)
 
+# YouTube Channels
 
+[Domain-Driven Design Europe](https://www.youtube.com/channel/UC3PGn-hQdbtRiqxZK9XBGqQ/videos)
