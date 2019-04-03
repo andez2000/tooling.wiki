@@ -51,9 +51,11 @@
 
 [https://lostechies.com/joeocampo/2007/04/15/a-discussion-on-domain-driven-design-entities/](https://lostechies.com/joeocampo/2007/04/15/a-discussion-on-domain-driven-design-entities/)
 
-## Sagas
+## Sagas (and Process Managers)
 
 [http://udidahan.com/2009/04/20/saga-persistence-and-event-driven-architectures/](http://udidahan.com/2009/04/20/saga-persistence-and-event-driven-architectures/)
+
+[https://groups.google.com/forum/#!topic/dddcqrs/OnkyzZZ5CUU](https://groups.google.com/forum/#!topic/dddcqrs/OnkyzZZ5CUU)
 
 ## Double Dispatch
 
@@ -86,6 +88,22 @@
 [https://www.codeproject.com/Articles/339725/Domain-Driven-Design-Clear-Your-Concepts-Before-Yo](https://www.codeproject.com/Articles/339725/Domain-Driven-Design-Clear-Your-Concepts-Before-Yo)
 
 [https://www.red-gate.com/simple-talk/dotnet/net-framework/take-your-crud-to-the-next-level-with-ddd-concepts/](https://www.red-gate.com/simple-talk/dotnet/net-framework/take-your-crud-to-the-next-level-with-ddd-concepts/)
+
+[https://blog.ploeh.dk/2013/03/04/outside-in-tdd-versus-ddd/](https://blog.ploeh.dk/2013/03/04/outside-in-tdd-versus-ddd/)
+
+[https://www.devtrends.co.uk/blog/3-ways-to-avoid-an-anemic-domain-model-in-ef-core](https://www.devtrends.co.uk/blog/3-ways-to-avoid-an-anemic-domain-model-in-ef-core)
+
+[http://domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf](http://domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf)
+
+[http://ouarzy.azurewebsites.net/2016/02/17/the-ddd-paradox/](http://ouarzy.azurewebsites.net/2016/02/17/the-ddd-paradox/)
+
+[http://blog.zenmodeler.com/enterprise-design/2012/05/29/domain-driven-design-distillation-support-generic-and-core-domain.html](http://blog.zenmodeler.com/enterprise-design/2012/05/29/domain-driven-design-distillation-support-generic-and-core-domain.html)
+
+[https://techbeacon.com/app-dev-testing/why-you-need-domain-driven-design-even-though-you-think-you-dont?utm_medium=social&utm_campaign=postplanner&utm_source=twitter.com](https://techbeacon.com/app-dev-testing/why-you-need-domain-driven-design-even-though-you-think-you-dont?utm_medium=social&utm_campaign=postplanner&utm_source=twitter.com)
+
+# Microservices
+
+(https://www.infoq.com/news/2016/02/ddd-microservices?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global#.VsRd889rppM.twitter)
 
 # YouTube Channels
 
