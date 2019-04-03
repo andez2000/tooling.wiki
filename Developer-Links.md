@@ -15,3 +15,9 @@
 ## Misc
 
 [https://github.com/minimaxir/big-list-of-naughty-strings/blob/master/blns.txt](https://github.com/minimaxir/big-list-of-naughty-strings/blob/master/blns.txt)
+
+
+## Architecture
+
+
+[c4 Model](https://c4model.com/)
