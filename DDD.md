@@ -121,5 +121,5 @@
 
 [Keynote -- DDD Global Introduction. DDD IASA (2/8)](https://www.youtube.com/watch?v=lVjxxhA10w0)
 
-
+[YOW! 2011 Jim Webber - Domain-Driven Design for RESTful Systems](https://www.youtube.com/watch?v=aQVSzMV8DWc)
 
