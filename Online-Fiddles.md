@@ -1,5 +1,3 @@
-# Online Fiddles
-
 You will find a list of online places you can have a play with code without the need for running locally in a code editor.
 
 ## Multi-Language
