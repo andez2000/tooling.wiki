@@ -1,3 +1,7 @@
+# Tactical Design Patterns
+
+[https://afedyanin.wordpress.com/2016/04/27/ddd-tactical-design-patterns/](https://afedyanin.wordpress.com/2016/04/27/ddd-tactical-design-patterns/)
+
 ## Events
 
 [http://verraes.net/2014/11/domain-events/](http://verraes.net/2014/11/domain-events/)
@@ -27,5 +31,22 @@
 [https://blog.jonathanoliver.com/aggregate-roots-and-shared-data/](https://blog.jonathanoliver.com/aggregate-roots-and-shared-data/)
 
 [http://udidahan.com/2009/06/29/dont-create-aggregate-roots/](http://udidahan.com/2009/06/29/dont-create-aggregate-roots/)
+
+## Services
+
+[https://lostechies.com/jimmybogard/2010/04/14/injecting-services-into-entities/](https://lostechies.com/jimmybogard/2010/04/14/injecting-services-into-entities/)
+
+[http://gorodinski.com/blog/2012/04/14/services-in-domain-driven-design-ddd/](http://gorodinski.com/blog/2012/04/14/services-in-domain-driven-design-ddd/)
+
+[https://lostechies.com/jimmybogard/2008/08/21/services-in-domain-driven-design/](https://lostechies.com/jimmybogard/2008/08/21/services-in-domain-driven-design/)
+
+
+## Entities, Value Objects, and Aggregate Roots
+
+[https://lostechies.com/jimmybogard/2008/05/21/entities-value-objects-aggregates-and-roots/](https://lostechies.com/jimmybogard/2008/05/21/entities-value-objects-aggregates-and-roots/)
+
+[https://www.developerfusion.com/article/10077/domain-driven-design-a-step-by-step-guide-part-2/](https://www.developerfusion.com/article/10077/domain-driven-design-a-step-by-step-guide-part-2/)
+
+
 
 
