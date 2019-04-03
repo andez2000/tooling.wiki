@@ -1,6 +1,6 @@
 Welcome to the Tooling wiki!  This is not a source repository.  Just a set of cool links.
 
-Windows Tools
+[[Windows Tools|Windows Tools]]
 
 [[Online Tools|Online Tools]]
 
