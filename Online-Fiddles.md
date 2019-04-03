@@ -10,6 +10,8 @@ You will find a list of online places you can have a play with code without the 
 
 [https://codepen.io/](https://codepen.io/)
 
+[Telerik Kendo](https://dojo.telerik.com/)
+
 ## Typescript
 
 [https://www.typescriptlang.org/play/](https://www.typescriptlang.org/play/)
