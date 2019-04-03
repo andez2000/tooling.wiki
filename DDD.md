@@ -123,3 +123,4 @@
 
 [YOW! 2011 Jim Webber - Domain-Driven Design for RESTful Systems](https://www.youtube.com/watch?v=aQVSzMV8DWc)
 
+[Deconstructing Monoliths with Domain Driven Design - Rohit Kelapure, David Turanski, Rohit Sood](https://www.youtube.com/watch?v=by8SdfF56vI)
