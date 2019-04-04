@@ -37,3 +37,13 @@ If you want to find alternatives to the above then look here:
 # Excellent Collections
 
 [SysInternals (Mark Russinovic)](https://docs.microsoft.com/en-us/sysinternals/)
+
+# Screen Recording and Snapshots
+
+[Techsmith Jing](https://www.techsmith.com/jing-tool.html)
+
+# Comparison
+
+[Winmerge](http://winmerge.org/)
+
+Be sure to head over to [Scott Hanselman's Blog for a list of tools he compiled](https://www.hanselman.com/blog/ScottHanselmans2014UltimateDeveloperAndPowerUsersToolListForWindows.aspx).
